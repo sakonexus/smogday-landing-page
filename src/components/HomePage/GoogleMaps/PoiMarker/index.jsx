@@ -4,9 +4,9 @@ const PoiMarkers = (props) => {
   return (
     <>
       {props.pois.map((poi) => (
-        <AdvancedMarker key={poi.key} position={poi.location}>
+        <AdvancedMarker key={poi.key} position={poi.location} title={poi.title}>
           <Pin
-            background={'#FBBC04'}
+            background={'#F1F900'}
             glyphColor={'#000'}
             borderColor={'#000'}
           />
