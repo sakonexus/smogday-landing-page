@@ -15,6 +15,7 @@ const GoogleMaps = () => {
         lng: -122.26616690019051,
       },
       title: 'Smogday',
+      address: '131 Industrial Road, Suite 12, Belmont, CA 94002',
     },
   ];
 
