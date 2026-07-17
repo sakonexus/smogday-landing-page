@@ -11,8 +11,8 @@ const GoogleMaps = () => {
     {
       key: 'belmont_ca',
       location: {
-        lat: 37.52105763746327,
-        lng: -122.26616690019051,
+        lat: 37.5207513,
+        lng: -122.2661669,
       },
       title: 'Smogday',
       address: '131 Industrial Road, Suite 12, Belmont, CA 94002',
