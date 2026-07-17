@@ -42,7 +42,7 @@ function Marker({ poi, selectedKey, setSelectedKey }) {
 
       {selectedKey === poi.key && (
         <InfoWindow anchor={marker} onCloseClick={() => setSelectedKey(null)}>
-          <div>
+          <div className="max-w-38">
             <a
               href={`https://www.google.com/maps/dir/?api=1&destination=${poi.location.lat},${poi.location.lng}`}
               target="_blank"
@@ -56,11 +56,7 @@ function Marker({ poi, selectedKey, setSelectedKey }) {
                 </h3>
               </div>
 
-              <p className="text-slate-800 pb-2">
-                123 Main St
-                <br />
-                Belmont, CA 94002
-              </p>
+              <p className="text-slate-800 pb-2">{poi.address}</p>
             </a>
             <a
               href={`https://www.google.com/maps/dir/?api=1&destination=${poi.location.lat},${poi.location.lng}`}
